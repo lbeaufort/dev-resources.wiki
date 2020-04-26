@@ -9,3 +9,11 @@ What You'll Do
 * Defining code review guidelines and development processes addressing technical debt, maintaining and curating codebases, etc.
 * Ensuring proper unit and automated tests delivered before feature goes live.
 * Coach/mentor technical leads/engineers on design principles.
+
+What We're Looking For
+* Excellent communication and analytical skills.
+* Demonstrable ability to learn new technologies and process practices.
+* 10+ years experience in software development or a related field
+* Experience mentoring and developing software engineers
+* Strong communication skills with the ability to understand and explain technical issues to a non-technical audience
+* Experience working on a large object-oriented code base.
